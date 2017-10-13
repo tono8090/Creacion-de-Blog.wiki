@@ -1,1 +1,1 @@
-Welcome to the Creacion-de-Blog wiki!
+aqui puedes encontrar los pasos
